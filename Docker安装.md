@@ -48,3 +48,5 @@ services:
 | /opt/115strm/config.json | /app/config.json | 容器各项配置储存路径 |
 
 *  运行容器前确保映射路径有config.json这个文件，如果没有务必创建一个同名空文件，会自动写入
+*  安装完成后启动容器:  
+http://ip:8092 进入登录页面
