@@ -1,6 +1,3 @@
-- Home
-  - [FAQ](FAQ)
-
 - 安装
   - [Docker安装](Docker安装)
 
