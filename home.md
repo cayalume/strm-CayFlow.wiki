@@ -39,4 +39,4 @@
 
 ## 缺点
 
- - **302重定向**: emby2alist项目依赖alist/openlist
+ - **302重定向**: ~emby2alist项目依赖alist/openlist~(v1.0.5及之后版本已移除此依赖)
